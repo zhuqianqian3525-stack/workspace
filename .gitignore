@@ -1,0 +1,4 @@
+.clawhub/
+.openclaw/
+.DS_Store
+*.log
